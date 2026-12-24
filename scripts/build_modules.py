@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and sign AMD 31.60 modules for one exact Reefy kernel tree."""
+"""Build and sign AMD 31.70.1 modules for one exact Reefy kernel tree."""
 
 import argparse
 import contextlib
